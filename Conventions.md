@@ -11,6 +11,56 @@
 
 # Issue Convention
 
+## Label types
+
+|Label Name|Explain|
+|----|----|
+|💻 BackEnd|Related to BackEnd|
+|🚨 Bug|Something isn't working|
+|🔗 Chore|Updating grunt tasks etc(build, dependencies, config...); no production code change|
+|🎨 Design|UI design development|
+|✏️ Documentation|Improvements or additions to documentation|
+|➖ Duplicate|This issue or pull request already exists|
+|🛠 Feature|Functional development(Add, Update, Modify, Remove)|
+|💻 FrontEnd|Related to FrontEnd|
+|❤ Help wanted|Extra attention is needed|
+|💻 Infra|Related to Infra like Database|
+|⚠ Invalid|This doesn't seem right|
+|❓ Question|Further information is requested|
+|♻ Refactoring|Refactoring|
+|🚀 Release|New release|
+|💡 Suggestion|Suggest new feature or request|
+|💊 Test|Related to Test (Add, Refactor...etc)|
+
+## Issue Title
+
+```
+<Type><Scope>: <행위><서술>
+```
+
+- Type : Label 중 대표성을 띄는 것 하나를 선택
+- Scope : 선택사항으로, 해당 이슈가 속한 (클래스, 메서드, 패키지 등) 범위를 선택
+- 행위 : Add, Update, Delete, Create, FIx 등 행위로 문장을 시작하며, 첫 글자는 대문자.
+
+## Issue Body Template
+
+```
+## 📌 목적 / 이슈 내용
+
+> 내용
+
+## 📝 상세 내용
+
+- 내용
+
+## ✔ 체크 리스트
+- [ ] 내용
+
+## 💡 비고
+
+- (참고 사항 및 레퍼런스)
+- 내용
+```
 
 ---
 
