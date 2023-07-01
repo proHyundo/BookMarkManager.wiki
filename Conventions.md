@@ -81,3 +81,44 @@ remove | 파일을 삭제하는 작업만 수행한 경우
 ## PR Range
 - 작은 단위의 PR 을 생성하자.
 - 300~400 줄 이하를 권장하며 최대 1000 줄을 넘어가지 않도록 한다.
+
+## PR Body Template
+
+```
+Resolves #{이슈-번호}
+<!--
+e.g. Resolves #10 / Resolves #123,#345,#456 / Resolves #없음
+-->
+
+## Issue Define
+<!-- 해당 이슈를 정의/설명해 주세요 -->
+- 
+
+## Summary of resolutions or improvements
+<!-- 해결/개선 사항을 요약해 주세요. 이미지를 첨부해도 좋습니다. -->
+- 
+
+## Request for Reviews
+<!-- 어떤 부분을 중점으로 리뷰해 주었으면 하나요? -->
+- 
+
+### Reference
+
+<!-- 참고 자료 -->
+- 
+
+---
+
+### RCA Rule
+
+r: 꼭 반영해 주세요. 적극적으로 고려해 주세요. (Request changes)  
+c: 웬만하면 반영해 주세요. (Comment)  
+a: 반영해도 좋고 넘어가도 좋습니다. 그냥 사소한 의견입니다. (Approve)
+
+
+<!-- Title Convention
+- 하나의 커밋일 경우 해당 커밋 메시지와 동일하게 작성한다.
+- 여러 커밋이 포함된 경우 요약되어야 한다.
+- 단일 이슈일 경우 <Subject> ‘공백’ (#이슈번호), 복수 이슈일 경우 쉼표로 구분하여 여러 이슈번호를 적는다.
+-->
+```
